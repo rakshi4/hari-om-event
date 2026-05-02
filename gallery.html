@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Gallery | Hari Om Digital & Events</title>
+  <meta name="description" content="Gallery and portfolio of events by Hari Om Digital & Events."/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .gallery-big{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+    }
+    .gallery-big .ph{height:220px}
+    .gallery-big .ph.tall{grid-row:span 2;height:100%}
+    @media(max-width:900px){
+      .gallery-big{grid-template-columns:repeat(2,1fr)}
+      .gallery-big .ph.tall{grid-row:span 1;height:220px}
+    }
+    @media(max-width:520px){
+      .gallery-big{grid-template-columns:1fr}
+    }
+    .cat-pill{
+      display:inline-flex;
+      padding:7px 16px;border-radius:999px;
+      border:1px solid var(--border-subtle);
+      background:rgba(255,255,255,.04);
+      font-size:13px;font-weight:600;cursor:pointer;
+      color:var(--muted);transition:all .2s;
+      font-family:'Plus Jakarta Sans',sans-serif;
+    }
+    .cat-pill.active,.cat-pill:hover{
+      background:rgba(233,30,140,.14);
+      border-color:rgba(233,30,140,.4);
+      color:var(--text);
+    }
+  </style>
+</head>
+<body>
+
+<a class="wa-float" href="https://wa.me/919214411463" target="_blank" rel="noreferrer">💬</a>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img class="logo-img" src="logo.png" alt="Hari Om Digital & Events"/>
+      <div class="brand-text">
+        <h1>Hari Om Digital & Events</h1>
+        <p>We Make Something Different</p>
+      </div>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="cta">
+      <a class="btn primary" href="contact.html">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="pageHero">
+    <div class="container">
+      <div class="kicker" style="display:inline-flex"><span class="kicker-dot"></span>Our Portfolio</div>
+      <h2>Event Gallery</h2>
+      <p>Every frame tells a story. Explore our work across weddings, parties, and corporate events.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Filter pills -->
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px">
+        <button class="cat-pill active">All Events</button>
+        <button class="cat-pill">💍 Weddings</button>
+        <button class="cat-pill">🎂 Birthdays</button>
+        <button class="cat-pill">🏢 Corporate</button>
+        <button class="cat-pill">📸 Photography</button>
+      </div>
+
+      <div class="gallery-big">
+        <div class="ph tall"><span class="ph-icon">💍</span>Grand Wedding Setup</div>
+        <div class="ph"><span class="ph-icon">🌸</span>Floral Stage</div>
+        <div class="ph"><span class="ph-icon">🎈</span>Birthday Decor</div>
+        <div class="ph"><span class="ph-icon">✨</span>LED Stage Design</div>
+        <div class="ph"><span class="ph-icon">🎊</span>Reception Hall</div>
+        <div class="ph tall"><span class="ph-icon">📸</span>Wedding Photography</div>
+        <div class="ph"><span class="ph-icon">🎥</span>Cinematic Reel</div>
+        <div class="ph"><span class="ph-icon">🚪</span>Gate Entrance</div>
+        <div class="ph"><span class="ph-icon">🎠</span>Theme Party</div>
+        <div class="ph"><span class="ph-icon">🏢</span>Corporate Event</div>
+        <div class="ph"><span class="ph-icon">💡</span>Lighting Setup</div>
+        <div class="ph"><span class="ph-icon">🎤</span>Sound & Stage</div>
+      </div>
+
+      <!-- Instagram CTA -->
+      <div class="card" style="margin-top:20px;padding:28px;text-align:center;background:linear-gradient(135deg,rgba(233,30,140,.1),rgba(255,107,43,.06));border-color:rgba(233,30,140,.22)">
+        <p style="font-size:22px;margin-bottom:6px">📸</p>
+        <h3 style="margin-bottom:8px;font-family:'Cinzel',serif">See Real Photos on Instagram</h3>
+        <p style="color:var(--muted);margin-bottom:18px;font-size:14px">
+          Follow <strong>@hariomdigitalevent</strong> for live event photos, reels, and behind-the-scenes moments.
+        </p>
+        <a class="btn primary" href="https://www.instagram.com/hariomdigitalevent/" target="_blank" rel="noreferrer">Open @hariomdigitalevent</a>
+      </div>
+
+      <!-- How to add photos note -->
+      <div class="card item" style="margin-top:14px;border-color:rgba(255,107,43,.2);background:rgba(255,107,43,.04)">
+        <h4 style="color:var(--orange)">📁 Adding Your Real Photos</h4>
+        <p>Replace the placeholder boxes above with your own images.<br>
+        In <code style="color:var(--pink)">gallery.html</code>, replace <code>&lt;div class="ph"&gt;</code> with:<br>
+        <code style="color:var(--muted)">&lt;img src="your-photo.jpg" style="width:100%;height:220px;object-fit:cover;border-radius:18px"&gt;</code></p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footerInner">
+      <div class="footerBrand">
+        <h3>Hari Om Digital & Events</h3>
+        <p>📞 +91-9214411463 &nbsp;|&nbsp; 📧 hariomdigitalevent@gmail.com</p>
+      </div>
+      <div class="footerLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/hariomdigitalevent/" target="_blank">Instagram</a>
+      </div>
+    </div>
+    <div class="footerBottom">© <span id="year"></span> Hari Om Digital & Events · Mukesh Sankhala</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
